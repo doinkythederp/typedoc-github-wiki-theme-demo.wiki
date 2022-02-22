@@ -1,4 +1,4 @@
-## typedoc-github-wiki-theme-demo
+## typedoc-example
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
